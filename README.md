@@ -1,16 +1,18 @@
-## Hi there 👋
+## Welcome 👋😁
+I'm an aspiring 🤖 robotics software engineer, 🎮 game developer, and 💻 passionate tutor for computer science. 
 
-<!--
-**Isaiah15414/Isaiah15414** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Languages
+- Python
+- C/C++
+- Java
+- HTML/CSS
+- Typst
+- GDScript
 
-Here are some ideas to get you started:
+### Interests
+- Web/app dev
+- Cybersecurity
+- Robotics
+- UI/UX
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Check out my [Linkedin](linkedin.com/in/isaiah-blanc)!
