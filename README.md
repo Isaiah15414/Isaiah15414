@@ -15,4 +15,4 @@ I'm an aspiring 🤖 robotics software engineer, 🎮 game developer, and 💻 p
 - Robotics
 - UI/UX
 
-Check out my [Linkedin](linkedin.com/in/isaiah-blanc)!
+Check out my [Linkedin](https://linkedin.com/in/isaiah-blanc)!
