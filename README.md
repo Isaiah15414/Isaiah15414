@@ -1,5 +1,5 @@
 ## Welcome 👋😁
-I'm an aspiring 🤖 robotics software engineer, 🎮 game developer, and 💻 passionate tutor for computer science. 
+I'm an aspiring software developer studying CS @ UMD. Check out my [Linkedin](https://linkedin.com/in/isaiah-blanc)!
 
 ### Languages
 - Python
@@ -14,5 +14,3 @@ I'm an aspiring 🤖 robotics software engineer, 🎮 game developer, and 💻 p
 - Cybersecurity
 - Robotics
 - UI/UX
-
-Check out my [Linkedin](https://linkedin.com/in/isaiah-blanc)!
